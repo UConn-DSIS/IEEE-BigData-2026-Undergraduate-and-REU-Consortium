@@ -75,11 +75,12 @@
   /* ---------- Sections ---------- */
   main section.block { padding-top: 56px; }
   .block > h2 { font-size: 28px; color: #10131a; }
-  .block > h2 + p.intro { color: var(--ink-2); margin: 8px 0 0; max-width: 780px; }
+  .block > h2 + p.intro { color: var(--ink-2); margin: 8px 0 0; }
   .block > .body { margin-top: 22px; }
 
   .card { background: var(--surface); border: 1px solid var(--tint-line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
   .card + .card, .card + .interlude, .interlude + .card { margin-top: 18px; }
+  .keynotes > .card + .card, .notes > .card + .card { margin-top: 0; }
   .card-h { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; background: var(--tint); border-bottom: 1px solid var(--tint-line); padding: 16px 22px; }
   .card-h h3 { font-size: 19px; color: var(--tint-ink); }
   .eyebrow { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
@@ -238,8 +239,6 @@
   <div class="wrap">
     <span class="tag">IEEE BigData 2026 · Undergraduate and REU Consortium</span>
     <h1>Program Schedule</h1>
-    <p class="sub">Thursday, December 17, 2026 · Estrella · Phoenix, Arizona, USA</p>
-    <p class="lede">A full day of undergraduate and REU research in big data: two invited keynotes, four oral sessions, a poster session, and the best paper awards.</p>
   </div>
 </div>
 
@@ -249,7 +248,7 @@
     <ul>
       <li><span class="k">Date</span><span class="v">Dec 17, 2026<small>Thursday</small></span></li>
       <li><span class="k">Time</span><span class="v">10:30 – 18:00<small>Local time (MST)</small></span></li>
-      <li><span class="k">Room</span><span class="v">Estrella<small>IEEE BigData 2026, Phoenix, AZ</small></span></li>
+      <li><span class="k">Location</span><span class="v">Estrella<small>Phoenix, AZ, USA</small></span></li>
       <li><span class="k">Program</span><span class="v">22 papers<small>2 keynotes · 4 sessions · posters</small></span></li>
     </ul>
   </div>
@@ -313,7 +312,7 @@
 
   <section class="block" id="program" aria-labelledby="program-h">
     <h2 id="program-h">Detailed Program</h2>
-    <p class="intro">In-person talks are 10 minutes plus 2 minutes of Q&amp;A; remote presentations are 8 minutes. <sup style="color:var(--accent);font-weight:700">†</sup> marks the contact person for each paper.</p>
+    <p class="intro">In-person talks are 10 minutes plus 2 minutes of Q&amp;A. Remote presentations are 8 minutes.<br><span style="color:var(--accent);font-weight:700">†</span> marks the contact person for each paper.</p>
     <div class="body">
 
     <div class="interlude key"><span class="clock">10:30 – 11:00</span><span><strong>Keynote Talk I</strong> · Prof. Huan Liu</span></div>
