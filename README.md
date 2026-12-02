@@ -5,7 +5,7 @@ Program schedule website for the **IEEE BigData 2026 Undergraduate and REU Conso
 
 - **Date:** Thursday, December 17, 2026, 10:30 – 18:00 (MST)
 - **Location:** Estrella, Phoenix, AZ, USA
-- **Call for papers:** <https://bigdataieee.org/BigData2026/undergraduate-reu-consortium/>
+- **Consortium homepage:** <https://bigdataieee.org/BigData2026/undergraduate-reu-consortium/>
 
 The site is a single static page, `index.html`. No build step is needed.
 To publish it with GitHub Pages, go to **Settings → Pages** and deploy from the `main` branch, root folder (`/`).
