@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Program Schedule | IEEE BigData 2026 Undergraduate and REU Consortium</title>
+<meta name="description" content="Program schedule of the IEEE BigData 2026 Undergraduate and REU Consortium, December 17, 2026, Phoenix, Arizona, USA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c41e3a'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'%3EBD%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f7f9fc;
+    --surface: #ffffff;
+    --ink: #171717;
+    --ink-2: #3d4452;
+    --muted: #667085;
+    --line: #e3e8ef;
+    --accent: #c41e3a;
+    --accent-dark: #9e1730;
+    --tint: #eaf3fb;
+    --tint-line: #cfe2f3;
+    --tint-ink: #10324f;
+    --gold: #f2c230;
+    --gold-ink: #1d1a0e;
+    --bp: #fff4d6;  --bp-ink: #7a5300;
+    --ru: #eef1f5;  --ru-ink: #3d4a5c;
+    --hm: #fdebee;  --hm-ink: #9e1730;
+    --radius: 12px;
+    --shadow: 0 1px 2px rgba(16,24,40,.05), 0 1px 3px rgba(16,24,40,.06);
+    --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    --head: Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); -webkit-text-size-adjust: 100%; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3 { font-family: var(--head); line-height: 1.25; margin: 0; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Site header ---------- */
+  .site-header { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+  .site-header .wrap { display: flex; align-items: center; gap: 20px; min-height: 68px; }
+  .brand { display: flex; align-items: center; gap: 14px; color: var(--ink); }
+  .brand:hover { text-decoration: none; }
+  .logo { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 10px; background: var(--accent); color: #fff; font: 700 15px/1 var(--head); letter-spacing: .5px; flex: none; }
+  .brand-text { display: flex; flex-direction: column; }
+  .brand-text strong { font: 700 18px/1.2 var(--head); }
+  .brand-text span { font-size: 13px; color: var(--muted); }
+  .nav { margin-left: auto; display: flex; gap: 2px; flex-wrap: nowrap; flex: none; }
+  .nav a { color: var(--ink-2); font-size: 14.5px; padding: 6px 10px; border-radius: 6px; white-space: nowrap; }
+  .nav a:hover { background: var(--tint); color: var(--tint-ink); text-decoration: none; }
+  .nav a.ext::after { content: " \2197"; font-size: 12px; color: var(--muted); }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; overflow: hidden; color: #fff;
+    background:
+      radial-gradient(ellipse 60% 70% at 78% 100%, rgba(255,170,80,.55), transparent 70%),
+      linear-gradient(180deg, #1d2547 0%, #3b2f5c 42%, #8a4a4f 78%, #c8703f 100%); }
+  .hero svg.ridge { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 120px; }
+  .hero .wrap { position: relative; padding-top: 64px; padding-bottom: 104px; }
+  .tag { display: inline-block; background: var(--gold); color: var(--gold-ink); font: 700 14px/1 var(--head); padding: 8px 12px; border-radius: 4px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 52px); margin: 18px 0 10px; text-shadow: 0 2px 12px rgba(0,0,0,.25); }
+  .hero .sub { font: 700 clamp(16px, 2.2vw, 20px)/1.4 var(--head); margin: 0; opacity: .95; }
+  .hero .lede { max-width: 720px; margin: 14px 0 0; color: rgba(255,255,255,.86); }
+
+  /* ---------- Facts strip ---------- */
+  .facts { margin-top: -56px; position: relative; z-index: 2; }
+  .facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 20px rgba(16,24,40,.08); }
+  .facts li { padding: 18px 22px; border-left: 1px solid var(--line); }
+  .facts li:first-child { border-left: 0; }
+  .facts .k { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .facts .v { display: block; font: 700 17px/1.35 var(--head); margin-top: 4px; }
+  .facts .v small { display: block; font: 400 13.5px/1.4 var(--sans); color: var(--muted); margin-top: 2px; }
+
+  /* ---------- Sections ---------- */
+  main section.block { padding-top: 56px; }
+  .block > h2 { font-size: 28px; color: #10131a; }
+  .block > h2 + p.intro { color: var(--ink-2); margin: 8px 0 0; max-width: 780px; }
+  .block > .body { margin-top: 22px; }
+
+  .card { background: var(--surface); border: 1px solid var(--tint-line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .card + .card, .card + .interlude, .interlude + .card { margin-top: 18px; }
+  .card-h { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; background: var(--tint); border-bottom: 1px solid var(--tint-line); padding: 16px 22px; }
+  .card-h h3 { font-size: 19px; color: var(--tint-ink); }
+  .eyebrow { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .card-h-meta { display: flex; flex-direction: column; align-items: flex-end; text-align: right; }
+  .clock { font: 700 16px/1.3 var(--head); color: var(--tint-ink); font-variant-numeric: tabular-nums; }
+  .fmt { font-size: 13px; color: var(--muted); }
+
+  /* ---------- At a glance ---------- */
+  .glance { list-style: none; margin: 0; padding: 0; }
+  .glance li { display: grid; grid-template-columns: 150px 1fr auto; gap: 18px; align-items: center; padding: 13px 22px; border-top: 1px solid var(--line); }
+  .glance li:first-child { border-top: 0; }
+  .glance .gt { font: 700 15px/1.3 var(--head); font-variant-numeric: tabular-nums; color: var(--ink); }
+  .glance .gw strong { font-family: var(--head); }
+  .glance .gw > span:not(.pill) { display: block; font-size: 14px; color: var(--muted); }
+  .glance a.jump { font-size: 13.5px; white-space: nowrap; }
+  .glance li.soft { background: #fbfcfe; }
+  .glance li.soft .gw strong { color: var(--ink-2); font-weight: 600; }
+  .pill { display: inline-block; font: 600 11.5px/1 var(--sans); letter-spacing: .04em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; margin-right: 8px; vertical-align: 2px; }
+  .pill.key { background: #fdebee; color: var(--accent-dark); }
+  .pill.ses { background: var(--tint); color: var(--tint-ink); }
+  .pill.pos { background: #e9f6ee; color: #1f6b3d; }
+  .pill.brk { background: #f1f2f4; color: #5b6472; }
+  .pill.awd { background: var(--bp); color: var(--bp-ink); }
+
+  /* ---------- Keynotes ---------- */
+  .keynotes { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .keynote { padding: 0; }
+  .keynote .kb { padding: 20px 22px 22px; }
+  .keynote .who { display: flex; gap: 16px; align-items: center; }
+  .avatar { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--tint); color: var(--tint-ink); font: 700 19px/1 var(--head); border: 1px solid var(--tint-line); flex: none; }
+  .keynote .name { font: 700 20px/1.25 var(--head); }
+  .keynote .aff { color: var(--muted); font-size: 14.5px; }
+  .keynote dl { margin: 18px 0 0; display: grid; grid-template-columns: 76px 1fr; row-gap: 6px; font-size: 14.5px; }
+  .keynote dt { color: var(--muted); font-weight: 600; }
+  .keynote dd { margin: 0; color: var(--ink-2); }
+  .tba { font-style: italic; color: var(--muted); }
+
+  /* ---------- Paper tables ---------- */
+  .table-wrap { overflow-x: auto; }
+  table.papers { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.papers th { text-align: left; font: 700 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 12px 22px 10px; border-bottom: 1px solid var(--line); background: #fcfdfe; }
+  table.papers td { padding: 14px 22px; border-top: 1px solid var(--line); vertical-align: top; }
+  table.papers tbody tr:first-child td { border-top: 0; }
+  table.papers tbody tr:hover td { background: #fbfcfe; }
+  td.t { width: 104px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.t time { display: block; font: 700 15.5px/1.3 var(--head); }
+  td.t .t-end { font-size: 13px; color: var(--muted); }
+  td.pid { width: 96px; white-space: nowrap; font: 600 13px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink-2); }
+  .ptitle { font-weight: 600; color: var(--ink); line-height: 1.45; }
+  .pauth { margin-top: 4px; font-size: 14px; color: var(--muted); }
+  .contact { color: var(--ink-2); }
+  .contact sup { color: var(--accent); font-weight: 700; margin-left: 1px; }
+  .award { display: inline-block; white-space: nowrap; font: 600 12px/1 var(--sans); padding: 5px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+  .award-bp { background: var(--bp); color: var(--bp-ink); border: 1px solid #f1d58a; }
+  .award-ru { background: var(--ru); color: var(--ru-ink); border: 1px solid #d5dbe4; }
+  .award-hm { background: var(--hm); color: var(--hm-ink); border: 1px solid #f5c6cf; }
+  table.awards td:first-child { width: 190px; }
+  table.awards .award { margin-left: 0; }
+
+  /* ---------- Interludes (keynote / poster / break slots) ---------- */
+  .interlude { display: flex; align-items: center; gap: 16px; padding: 14px 22px; border: 1px dashed #cdd5df; border-radius: var(--radius); background: #fbfcfe; color: var(--ink-2); }
+  .interlude .clock { color: var(--ink); min-width: 118px; }
+  .interlude strong { font-family: var(--head); color: var(--ink); }
+  .interlude.key { border-style: solid; border-color: #f5c6cf; background: #fff8f9; }
+
+  /* ---------- Notes ---------- */
+  .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .notes .card { padding: 20px 22px; border-color: var(--line); }
+  .notes h3 { font-size: 17px; margin-bottom: 10px; }
+  .notes ul { margin: 0; padding-left: 20px; color: var(--ink-2); font-size: 15px; }
+  .notes li + li { margin-top: 6px; }
+  .legend { list-style: none; padding: 0 !important; }
+  .legend li { display: flex; gap: 10px; align-items: center; }
+  .legend .sym { width: 26px; text-align: center; font-weight: 700; color: var(--accent); }
+
+  /* ---------- Footer ---------- */
+  footer.site-footer { margin-top: 72px; background: #10131a; color: #c9ced8; font-size: 14px; }
+  footer.site-footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  footer.site-footer a { color: #fff; }
+  footer.site-footer strong { color: #fff; font-family: var(--head); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1060px) {
+    .nav { display: none; }
+  }
+  @media (max-width: 900px) {
+    .facts ul { grid-template-columns: 1fr 1fr; }
+    .facts li:nth-child(3) { border-left: 0; }
+    .facts li:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .keynotes, .notes { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    .brand-text span { display: none; }
+    .brand-text strong { font-size: 15.5px; }
+    .hero .wrap { padding-top: 40px; padding-bottom: 92px; }
+    .facts ul { grid-template-columns: 1fr; }
+    .facts li { border-left: 0; border-top: 1px solid var(--line); padding: 14px 18px; }
+    .facts li:first-child { border-top: 0; }
+    .card-h { padding: 14px 16px; }
+    .card-h-meta { align-items: flex-start; text-align: left; }
+    .glance li { grid-template-columns: 1fr; gap: 2px; padding: 12px 16px; }
+    .glance a.jump { display: none; }
+    table.papers thead { display: none; }
+    table.papers, table.papers tbody, table.papers tr, table.papers td { display: block; width: auto; }
+    table.papers tr { padding: 12px 16px; border-top: 1px solid var(--line); }
+    table.papers tbody tr:first-child { border-top: 0; }
+    table.papers td { padding: 0; border: 0; }
+    td.t, td.pid { display: inline-block !important; margin-right: 10px; }
+    td.t time { display: inline; }
+    td.t .t-end { margin-left: 2px; }
+    table.papers td + td + td { margin-top: 4px; }
+    table.awards td:first-child { margin-bottom: 6px; }
+    .interlude { flex-direction: column; align-items: flex-start; gap: 2px; padding: 12px 16px; }
+  }
+  @media print {
+    .site-header { position: static; box-shadow: none; }
+    .nav, .glance a.jump { display: none; }
+    .hero { color: #000; background: none; }
+    .hero svg.ridge { display: none; }
+    .hero .lede { color: #333; }
+    .facts { margin-top: 0; }
+    body { background: #fff; }
+    .card, .interlude { break-inside: avoid; box-shadow: none; }
+    footer.site-footer { background: none; color: #333; }
+    footer.site-footer a, footer.site-footer strong { color: #000; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="IEEE BigData 2026 Undergraduate and REU Consortium">
+      <span class="logo" aria-hidden="true">BD</span>
+      <span class="brand-text">
+        <strong>2026 IEEE International Conference on Big Data</strong>
+        <span>Undergraduate and REU Consortium</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Page sections">
+      <a href="#glance">At a Glance</a>
+      <a href="#keynotes">Keynotes</a>
+      <a href="#program">Program</a>
+      <a href="#awards">Awards</a>
+      <a class="ext" href="https://bigdataieee.org/BigData2026/undergraduate-reu-consortium/">Consortium</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <svg class="ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 78 L90 52 L170 70 L260 30 L330 58 L420 40 L520 72 L600 46 L700 64 L790 22 L880 56 L960 44 L1050 70 L1150 36 L1240 60 L1340 42 L1440 66 L1440 120 L0 120 Z" fill="#2a1f33" opacity=".55"/>
+    <path d="M0 98 L120 80 L230 94 L340 72 L470 96 L590 78 L720 92 L860 70 L990 94 L1120 80 L1260 96 L1440 84 L1440 120 L0 120 Z" fill="#f7f9fc"/>
+  </svg>
+  <div class="wrap">
+    <span class="tag">IEEE BigData 2026 · Undergraduate and REU Consortium</span>
+    <h1>Program Schedule</h1>
+    <p class="sub">Thursday, December 17, 2026 · Estrella · Phoenix, Arizona, USA</p>
+    <p class="lede">A full day of undergraduate and REU research in big data: two invited keynotes, four oral sessions, a poster session, and the best paper awards.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="facts" aria-label="Key facts">
+    <ul>
+      <li><span class="k">Date</span><span class="v">Dec 17, 2026<small>Thursday</small></span></li>
+      <li><span class="k">Time</span><span class="v">10:30 – 18:00<small>Local time (MST)</small></span></li>
+      <li><span class="k">Room</span><span class="v">Estrella<small>IEEE BigData 2026, Phoenix, AZ</small></span></li>
+      <li><span class="k">Program</span><span class="v">22 papers<small>2 keynotes · 4 sessions · posters</small></span></li>
+    </ul>
+  </div>
+
+  <section class="block" id="glance" aria-labelledby="glance-h">
+    <h2 id="glance-h">Program at a Glance</h2>
+    <p class="intro">All times are local time in Phoenix, Arizona (MST, UTC−7).</p>
+    <div class="body card">
+      <ul class="glance">
+        <li><span class="gt">10:30 – 11:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk I</strong><span>Prof. Huan Liu</span></span><a class="jump" href="#keynotes">Details</a></li>
+        <li><span class="gt">11:00 – 12:00</span><span class="gw"><span class="pill ses">Session I</span><strong>AI for Health &amp; Biomedical Data</strong><span>5 papers · in person</span></span><a class="jump" href="#s1">Papers</a></li>
+        <li class="soft"><span class="gt">12:00 – 13:30</span><span class="gw"><span class="pill pos">Posters</span><strong>Poster Session</strong></span><a class="jump" href="#posters">Details</a></li>
+        <li><span class="gt">13:30 – 14:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk II</strong><span>Prof. Steven Fernandes</span></span><a class="jump" href="#keynotes">Details</a></li>
+        <li><span class="gt">14:00 – 15:24</span><span class="gw"><span class="pill ses">Session II</span><strong>Trustworthy AI, Security &amp; Systems</strong><span>7 papers · in person</span></span><a class="jump" href="#s2">Papers</a></li>
+        <li class="soft"><span class="gt">15:30 – 16:00</span><span class="gw"><span class="pill brk">Break</span><strong>Coffee Break</strong></span><span></span></li>
+        <li><span class="gt">16:00 – 17:12</span><span class="gw"><span class="pill ses">Session III</span><strong>Scientific ML, Sensing &amp; Discovery</strong><span>6 papers · in person</span></span><a class="jump" href="#s3">Papers</a></li>
+        <li><span class="gt">17:15 – 17:47</span><span class="gw"><span class="pill ses">Session IV</span><strong>Remote Presentations</strong><span>4 papers · remote</span></span><a class="jump" href="#s4">Papers</a></li>
+        <li><span class="gt">17:47 – 18:00</span><span class="gw"><span class="pill awd">Session V</span><strong>Awards &amp; Closing</strong></span><a class="jump" href="#awards">Awards</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="keynotes" aria-labelledby="keynotes-h">
+    <h2 id="keynotes-h">Keynote Speakers</h2>
+    <p class="intro">Each keynote is 25 minutes, followed by 5 minutes of Q&amp;A.</p>
+    <div class="body keynotes">
+      <article class="card keynote">
+        <header class="card-h">
+          <div><p class="eyebrow">Keynote Talk I</p><h3>10:30 – 11:00</h3></div>
+        </header>
+        <div class="kb">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">HL</span>
+            <div><div class="name">Prof. Huan Liu</div><div class="aff">Arizona State University</div></div>
+          </div>
+          <dl>
+            <dt>Title</dt><dd class="tba">To be announced</dd>
+            <dt>Abstract</dt><dd class="tba">To be announced</dd>
+            <dt>Bio</dt><dd class="tba">To be announced</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="card keynote">
+        <header class="card-h">
+          <div><p class="eyebrow">Keynote Talk II</p><h3>13:30 – 14:00</h3></div>
+        </header>
+        <div class="kb">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">SF</span>
+            <div><div class="name">Prof. Steven Fernandes</div><div class="aff">Creighton University</div></div>
+          </div>
+          <dl>
+            <dt>Title</dt><dd class="tba">To be announced</dd>
+            <dt>Abstract</dt><dd class="tba">To be announced</dd>
+            <dt>Bio</dt><dd class="tba">To be announced</dd>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="program" aria-labelledby="program-h">
+    <h2 id="program-h">Detailed Program</h2>
+    <p class="intro">In-person talks are 10 minutes plus 2 minutes of Q&amp;A; remote presentations are 8 minutes. <sup style="color:var(--accent);font-weight:700">†</sup> marks the contact person for each paper.</p>
+    <div class="body">
+
+    <div class="interlude key"><span class="clock">10:30 – 11:00</span><span><strong>Keynote Talk I</strong> · Prof. Huan Liu</span></div>
+
+    <section class="card session" id="s1">
+      <header class="card-h">
+        <div>
+          <p class="eyebrow">Session I</p>
+          <h3>AI for Health &amp; Biomedical Data</h3>
+        </div>
+        <div class="card-h-meta"><span class="clock">11:00 – 12:00</span><span class="fmt">In person · 10 min talk + 2 min Q&amp;A</span></div>
+      </header>
+      <div class="table-wrap">
+        <table class="papers">
+          <thead><tr><th scope="col">Time</th><th scope="col">ID</th><th scope="col">Paper</th></tr></thead>
+          <tbody>
+          <tr>
+            <td class="t"><time>11:00</time><span class="t-end">–11:12</span></td>
+            <td class="pid">SP17207</td>
+            <td><div class="ptitle">Interpretable Machine Learning for Aphasia Detection from Connected Speech: A Speaker-Independent Evaluation Using AphasiaBank</div>
+              <div class="pauth">Emmanuel Salazar, <span class="contact">Priya Deshpande<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>11:12</time><span class="t-end">–11:24</span></td>
+            <td class="pid">SP17208</td>
+            <td><div class="ptitle">Evaluating Aggregation Strategies for Patient Level Brain Tumor Classification from Stimulated Raman Histology</div>
+              <div class="pauth">Joshua Hubble, <span class="contact">Priya Deshpande<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>11:24</time><span class="t-end">–11:36</span></td>
+            <td class="pid">SP17211</td>
+            <td><div class="ptitle">Geant4 Simulation of Y-90 Imaging: A Deep Learning Framework for 3D Image Enhancement <span class="award award-hm">&#x2605; Honorable Mention</span></div>
+              <div class="pauth">Ertan Dogan, Sidhya Pathak, <span class="contact">Victor Sandrin<sup title="Contact person">†</sup></span>, Xueying Sun, Hussam Fateen, Ehsan Shakeri, Matthias Gobbert, Ayan Kabaria, Muhammad Khalid, Sophia Lopez, Abby Nam, Harrison Lewis, Farshad Safavi, Ananta Chalise, Lei Ren, Stephen Peterson, Jerimy Polf</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>11:36</time><span class="t-end">–11:48</span></td>
+            <td class="pid">SP17216</td>
+            <td><div class="ptitle">Smart Med Companion: Privacy-Preserving Retrieval-Augmented Generation for Dementia Medication Management</div>
+              <div class="pauth">Rohit Nikumbh, <span class="contact">Nazmus Shakib Shadin<sup title="Contact person">†</sup></span>, Xinyue Zhang, Modupe Akintomide</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>11:48</time><span class="t-end">–12:00</span></td>
+            <td class="pid">SP17218</td>
+            <td><div class="ptitle">Graph-Based Adverse Event Detection and Classification</div>
+              <div class="pauth">Stefanny Do, Rayelle McHayle, Nikhil Yeminedi, <span class="contact">Mario M. Kubek<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="interlude" id="posters"><span class="clock">12:00 – 13:30</span><span><strong>Poster Session</strong></span></div>
+
+    <div class="interlude key"><span class="clock">13:30 – 14:00</span><span><strong>Keynote Talk II</strong> · Prof. Steven Fernandes</span></div>
+
+    <section class="card session" id="s2">
+      <header class="card-h">
+        <div>
+          <p class="eyebrow">Session II</p>
+          <h3>Trustworthy AI, Security &amp; Systems</h3>
+        </div>
+        <div class="card-h-meta"><span class="clock">14:00 – 15:24</span><span class="fmt">In person · 10 min talk + 2 min Q&amp;A</span></div>
+      </header>
+      <div class="table-wrap">
+        <table class="papers">
+          <thead><tr><th scope="col">Time</th><th scope="col">ID</th><th scope="col">Paper</th></tr></thead>
+          <tbody>
+          <tr>
+            <td class="t"><time>14:00</time><span class="t-end">–14:12</span></td>
+            <td class="pid">SP17209</td>
+            <td><div class="ptitle">TAIRO: Trustworthiness Evaluation of Learned Robotic Policies Under Adversarial Cyberattacks</div>
+              <div class="pauth">Yves Velasquez Vega, Jachin Choi, Suraj Sood, Abhinav Kochar, Duy Ho, <span class="contact">Yugyung Lee<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>14:12</time><span class="t-end">–14:24</span></td>
+            <td class="pid">SP17213</td>
+            <td><div class="ptitle">Behavioral Authentication Under Attack: AI Mouse Bots, Human Impostors, and User-Specific Vulnerability</div>
+              <div class="pauth">Elbert Henriquez, Mahnoor Shahid, Rui Duan, <span class="contact">Yugyung Lee<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>14:24</time><span class="t-end">–14:36</span></td>
+            <td class="pid">SP17229</td>
+            <td><div class="ptitle">Metadata-Weighted Calibration for Reducing False Positives under Temporal Shift in Network Anomaly Detection <span class="award award-hm">&#x2605; Honorable Mention</span></div>
+              <div class="pauth"><span class="contact">Emmanuel Westra<sup title="Contact person">†</sup></span>, Muzakkiruddin Ahmed Mohammed, Abdelrahman Elfikky</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>14:36</time><span class="t-end">–14:48</span></td>
+            <td class="pid">SP17232</td>
+            <td><div class="ptitle">Higher-Order Transaction Modeling for Anti-Money Laundering with Motif-Grounded Hypergraphs</div>
+              <div class="pauth"><span class="contact">Abdullah Almekhyal<sup title="Contact person">†</sup></span>, Yousef Joudeh, Lulwah AlKulaib</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>14:48</time><span class="t-end">–15:00</span></td>
+            <td class="pid">SP17221</td>
+            <td><div class="ptitle">Hybrid Quantitative ML Model: A Two-Phase Empirical Diagnosis of Data Leakage and Metric Misuse</div>
+              <div class="pauth"><span class="contact">Vivian Chan<sup title="Contact person">†</sup></span>, Antoine Si, Mohammad Husain</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>15:00</time><span class="t-end">–15:12</span></td>
+            <td class="pid">SP17230</td>
+            <td><div class="ptitle">Reducing Communication and Comparisons in Block Nested-Loop Join</div>
+              <div class="pauth"><span class="contact">Arian Dehnavizadeh Zardoshti<sup title="Contact person">†</sup></span>, Shiva Jahangiri</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>15:12</time><span class="t-end">–15:24</span></td>
+            <td class="pid">SP17224</td>
+            <td><div class="ptitle">When Can Greedy Be Lazy? Fast Feature Selection under Weak Submodularity</div>
+              <div class="pauth">Ariel Balcacer, <span class="contact">Yanhui Zhu<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="interlude"><span class="clock">15:30 – 16:00</span><span><strong>Coffee Break</strong></span></div>
+
+    <section class="card session" id="s3">
+      <header class="card-h">
+        <div>
+          <p class="eyebrow">Session III</p>
+          <h3>Scientific ML, Sensing &amp; Discovery</h3>
+        </div>
+        <div class="card-h-meta"><span class="clock">16:00 – 17:12</span><span class="fmt">In person · 10 min talk + 2 min Q&amp;A</span></div>
+      </header>
+      <div class="table-wrap">
+        <table class="papers">
+          <thead><tr><th scope="col">Time</th><th scope="col">ID</th><th scope="col">Paper</th></tr></thead>
+          <tbody>
+          <tr>
+            <td class="t"><time>16:00</time><span class="t-end">–16:12</span></td>
+            <td class="pid">SP17212</td>
+            <td><div class="ptitle">Symbolic Gradient-Weighted Regression: A Scalable, Derivative-Consistent Surrogate for CALPHAD Thermodynamics in Phase-Field Simulations</div>
+              <div class="pauth"><span class="contact">Sakethram Ramakrishnan<sup title="Contact person">†</sup></span>, Anika Tabassum, Balasubramaniam Radhakrishnan</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>16:12</time><span class="t-end">–16:24</span></td>
+            <td class="pid">SP17219</td>
+            <td><div class="ptitle">Unsupervised Foreign Object Debris Detection Using LiDAR Point Clouds</div>
+              <div class="pauth">Arman Matevosyan, Sebastian Andrades, Koi Li, Micah Wagner, <span class="contact">Scott Wallace<sup title="Contact person">†</sup></span>, Dave Kim</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>16:24</time><span class="t-end">–16:36</span></td>
+            <td class="pid">SP17228</td>
+            <td><div class="ptitle">Synthetic County-Level Electricity Demand Profile Generation using Exogenous Features</div>
+              <div class="pauth"><span class="contact">Opeoluwa Odusote<sup title="Contact person">†</sup></span>, Jingong Chen, Kwanghee Won</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>16:36</time><span class="t-end">–16:48</span></td>
+            <td class="pid">SP17231</td>
+            <td><div class="ptitle">Estimating IFCB-Derived Aggregate Biovolume Density from PACE Hyperspectral Reflectance with Limited Matchups <span class="award award-hm">&#x2605; Honorable Mention</span></div>
+              <div class="pauth">Zoya Rahman, Abdul Ariff, <span class="contact">Myungin Lee<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>16:48</time><span class="t-end">–17:00</span></td>
+            <td class="pid">SP17214</td>
+            <td><div class="ptitle">When Top-k Fails: Rethinking Stopping Rules for Embedding-Driven Literature Reviews</div>
+              <div class="pauth"><span class="contact">Jenna Pullen<sup title="Contact person">†</sup></span>, Izzy Illari, Rosalyn Rael, Bryan Kaiser</div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>17:00</time><span class="t-end">–17:12</span></td>
+            <td class="pid">SP17226</td>
+            <td><div class="ptitle">ProvPAL: Automated Citation Generation for Software and Data</div>
+              <div class="pauth"><span class="contact">Brian Zhang<sup title="Contact person">†</sup></span>, Deborah Khider</div></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card session" id="s4">
+      <header class="card-h">
+        <div>
+          <p class="eyebrow">Session IV</p>
+          <h3>Remote Presentations</h3>
+        </div>
+        <div class="card-h-meta"><span class="clock">17:15 – 17:47</span><span class="fmt">Remote · 8 min presentation</span></div>
+      </header>
+      <div class="table-wrap">
+        <table class="papers">
+          <thead><tr><th scope="col">Time</th><th scope="col">ID</th><th scope="col">Paper</th></tr></thead>
+          <tbody>
+          <tr>
+            <td class="t"><time>17:15</time><span class="t-end">–17:23</span></td>
+            <td class="pid">SP17217</td>
+            <td><div class="ptitle">Q-PRIME: Quantum Predictive Reliability for Intelligent Mitigation and Execution <span class="award award-bp">&#x1F3C6; Best Paper</span></div>
+              <div class="pauth">Avni Israni, <span class="contact">Marjan Asadinia<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>17:23</time><span class="t-end">–17:31</span></td>
+            <td class="pid">SP17223</td>
+            <td><div class="ptitle">A Regime-Aware Dual-Memory LLM Agent for Event-Driven Financial Forecasting <span class="award award-ru">&#x1F948; Runner-Up</span></div>
+              <div class="pauth">Leah Liu, Alexandra Ni, <span class="contact">Lecheng Zheng<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>17:31</time><span class="t-end">–17:39</span></td>
+            <td class="pid">SP17203</td>
+            <td><div class="ptitle">C-GramIR: Paired Auditing of Chinese AI-Text Detectors with Validated Local Grammatical Edits</div>
+              <div class="pauth">Tingrui You, Na Zhang, Ling Xiong, <span class="contact">Jimei Li<sup title="Contact person">†</sup></span></div></td>
+          </tr>
+          <tr>
+            <td class="t"><time>17:39</time><span class="t-end">–17:47</span></td>
+            <td class="pid">SP17225</td>
+            <td><div class="ptitle">Preference Is Not Position: Evaluating Reranking on NevIR in Fixed Hybrid Candidate Pools</div>
+              <div class="pauth"><span class="contact">Yuning Bian<sup title="Contact person">†</sup></span>, Lele Xu, Yifan Yuan, Xinyu Yin, Chengyan Zhan</div></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    </div>
+  </section>
+
+  <section class="block" id="awards" aria-labelledby="awards-h">
+    <h2 id="awards-h">Session V — Awards &amp; Closing</h2>
+    <p class="intro">17:47 – 18:00 · Congratulations to the award-winning papers of the IEEE BigData 2026 Undergraduate and REU Consortium.</p>
+    <div class="body card">
+      <div class="table-wrap">
+        <table class="papers awards">
+          <thead><tr><th scope="col">Award</th><th scope="col">ID</th><th scope="col">Paper &amp; Full Author List</th></tr></thead>
+          <tbody>
+          <tr class="award-bp-row">
+            <td><span class="award award-bp">&#x1F3C6; Best Paper</span></td>
+            <td class="pid">SP17217</td>
+            <td><div class="ptitle">Q-PRIME: Quantum Predictive Reliability for Intelligent Mitigation and Execution</div><div class="pauth">Avni Israni, Marjan Asadinia</div></td>
+          </tr>
+          <tr class="award-ru-row">
+            <td><span class="award award-ru">&#x1F948; Runner-Up</span></td>
+            <td class="pid">SP17223</td>
+            <td><div class="ptitle">A Regime-Aware Dual-Memory LLM Agent for Event-Driven Financial Forecasting</div><div class="pauth">Leah Liu, Alexandra Ni, Lecheng Zheng</div></td>
+          </tr>
+          <tr class="award-hm-row">
+            <td><span class="award award-hm">&#x2605; Honorable Mention</span></td>
+            <td class="pid">SP17231</td>
+            <td><div class="ptitle">Estimating IFCB-Derived Aggregate Biovolume Density from PACE Hyperspectral Reflectance with Limited Matchups</div><div class="pauth">Zoya Rahman, Abdul Ariff, Myungin Lee</div></td>
+          </tr>
+          <tr class="award-hm-row">
+            <td><span class="award award-hm">&#x2605; Honorable Mention</span></td>
+            <td class="pid">SP17229</td>
+            <td><div class="ptitle">Metadata-Weighted Calibration for Reducing False Positives under Temporal Shift in Network Anomaly Detection</div><div class="pauth">Emmanuel Westra, Muzakkiruddin Ahmed Mohammed, Abdelrahman Elfikky</div></td>
+          </tr>
+          <tr class="award-hm-row">
+            <td><span class="award award-hm">&#x2605; Honorable Mention</span></td>
+            <td class="pid">SP17211</td>
+            <td><div class="ptitle">Geant4 Simulation of Y-90 Imaging: A Deep Learning Framework for 3D Image Enhancement</div><div class="pauth">Ertan Dogan, Sidhya Pathak, Victor Sandrin, Xueying Sun, Hussam Fateen, Ehsan Shakeri, Matthias Gobbert, Ayan Kabaria, Muhammad Khalid, Sophia Lopez, Abby Nam, Harrison Lewis, Farshad Safavi, Ananta Chalise, Lei Ren, Stephen Peterson, Jerimy Polf</div></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="notes" aria-labelledby="notes-h">
+    <h2 id="notes-h">Notes</h2>
+    <div class="body notes">
+      <div class="card">
+        <h3>Presentation Format</h3>
+        <ul>
+          <li>Keynote talks: 25 minutes + 5 minutes Q&amp;A.</li>
+          <li>In-person presentations: 10 minutes + 2 minutes Q&amp;A.</li>
+          <li>Remote presentations: 8 minutes.</li>
+          <li>Poster session: 12:00 – 13:30.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Legend</h3>
+        <ul class="legend">
+          <li><span class="sym">†</span> Contact person</li>
+          <li><span class="sym">&#x1F3C6;</span> Best Paper</li>
+          <li><span class="sym">&#x1F948;</span> Runner-Up</li>
+          <li><span class="sym">&#x2605;</span> Honorable Mention</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong>IEEE BigData 2026 Undergraduate and REU Consortium</strong><br>
+      Held as part of the 2026 IEEE International Conference on Big Data, December 14–17, 2026, Phoenix, Arizona, USA.
+    </div>
+    <div>
+      <a href="https://bigdataieee.org/BigData2026/undergraduate-reu-consortium/">Consortium Call for Papers</a> ·
+      <a href="https://bigdataieee.org/BigData2026/">IEEE BigData 2026</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
