@@ -107,16 +107,17 @@
 
   /* ---------- Keynotes ---------- */
   .keynotes { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .keynote { padding: 0; }
-  .keynote .kb { padding: 20px 22px 22px; }
-  .keynote .who { display: flex; gap: 16px; align-items: center; }
-  .avatar { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--tint); color: var(--tint-ink); font: 700 19px/1 var(--head); border: 1px solid var(--tint-line); flex: none; }
-  .keynote .name { font: 700 20px/1.25 var(--head); }
+  .keynote .kb { padding: 20px 22px 24px; }
+  .keynote .ktitle { font: 700 18.5px/1.4 var(--head); color: var(--ink); margin: 0 0 16px; }
+  .keynote .who { display: flex; gap: 14px; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .avatar { position: relative; overflow: hidden; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--tint); color: var(--tint-ink); font: 700 20px/1 var(--head); border: 1px solid var(--tint-line); flex: none; }
+  .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+  .keynote .name { font: 700 18px/1.25 var(--head); }
   .keynote .aff { color: var(--muted); font-size: 14.5px; }
-  .keynote dl { margin: 18px 0 0; display: grid; grid-template-columns: 76px 1fr; row-gap: 6px; font-size: 14.5px; }
-  .keynote dt { color: var(--muted); font-weight: 600; }
-  .keynote dd { margin: 0; color: var(--ink-2); }
-  .tba { font-style: italic; color: var(--muted); }
+  .kpart { margin-top: 16px; }
+  .kpart h5 { margin: 0 0 4px; font: 700 12.5px/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .kpart p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+  .kpart cite { font-style: italic; }
 
   /* ---------- Paper tables ---------- */
   .table-wrap { overflow-x: auto; }
@@ -249,10 +250,10 @@
     <p class="intro">All times are local time in Phoenix, Arizona (MST, UTC−7).</p>
     <div class="body card">
       <ul class="glance">
-        <li><span class="gt">10:30 – 11:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk I</strong><span>Prof. Huan Liu</span></span><a class="jump" href="#keynotes">Details</a></li>
+        <li><span class="gt">10:30 – 11:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk I</strong><span>Prof. Huan Liu · The Role of Domain Expertise in the Era of GenAI – A Discussion</span></span><a class="jump" href="#keynotes">Details</a></li>
         <li><span class="gt">11:00 – 12:00</span><span class="gw"><span class="pill ses">Session I</span><strong>AI for Health &amp; Biomedical Data</strong><span>5 papers · in person</span></span><a class="jump" href="#s1">Papers</a></li>
         <li class="soft"><span class="gt">12:00 – 13:30</span><span class="gw"><span class="pill pos">Posters</span><strong>Poster Session</strong></span><a class="jump" href="#posters">Details</a></li>
-        <li><span class="gt">13:30 – 14:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk II</strong><span>Prof. Steven Fernandes</span></span><a class="jump" href="#keynotes">Details</a></li>
+        <li><span class="gt">13:30 – 14:00</span><span class="gw"><span class="pill key">Keynote</span><strong>Keynote Talk II</strong><span>Prof. Steven Fernandes · Fine-Tuning YOLO26 to Detect Outer and Inner Cochlear Hair Cells Using NAIRR Resources</span></span><a class="jump" href="#keynotes">Details</a></li>
         <li><span class="gt">14:00 – 15:24</span><span class="gw"><span class="pill ses">Session II</span><strong>Trustworthy AI, Security &amp; Systems</strong><span>7 papers · in person</span></span><a class="jump" href="#s2">Papers</a></li>
         <li class="soft"><span class="gt">15:30 – 16:00</span><span class="gw"><span class="pill brk">Break</span><strong>Coffee Break</strong></span><span></span></li>
         <li><span class="gt">16:00 – 17:12</span><span class="gw"><span class="pill ses">Session III</span><strong>Scientific ML, Sensing &amp; Discovery</strong><span>6 papers · in person</span></span><a class="jump" href="#s3">Papers</a></li>
@@ -271,15 +272,19 @@
           <div><p class="eyebrow">Keynote Talk I</p><h3>10:30 – 11:00</h3></div>
         </header>
         <div class="kb">
+          <h4 class="ktitle">The Role of Domain Expertise in the Era of GenAI – A Discussion</h4>
           <div class="who">
-            <span class="avatar" aria-hidden="true">HL</span>
+            <span class="avatar"><img src="https://webapp4.asu.edu/photo-ws/directory_photo/255975?blankImage2=1" alt="Prof. Huan Liu" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span aria-hidden="true">HL</span></span>
             <div><div class="name">Prof. Huan Liu</div><div class="aff">Arizona State University</div></div>
           </div>
-          <dl>
-            <dt>Title</dt><dd class="tba">To be announced</dd>
-            <dt>Abstract</dt><dd class="tba">To be announced</dd>
-            <dt>Bio</dt><dd class="tba">To be announced</dd>
-          </dl>
+          <div class="kpart">
+            <h5>Abstract</h5>
+            <p>What should or can we do in the era of GenAI? Grounded in insights from social media mining and from successful stories of GenAI, we discuss the role of domain expertise and propose Interdisciplinary Intelligence, a collaborative framework essential for the next frontier of AI. This framework not only drives technical innovation but also tackles the urgent socio-technical challenges of the LLM era, including bias, reliability, equity, evaluation, and the integrity of AI-assisted research. This talk serves as a call to action for computer scientists, data scientists, social scientists, ethicists, and policymakers to come together and co-create the future of responsible AI.</p>
+          </div>
+          <div class="kpart">
+            <h5>Speaker Bio</h5>
+            <p>Dr. Huan Liu is a Regents Professor and Ira A. Fulton Professor of Computer Science at Arizona State University. He is the recipient of the ACM SIGKDD 2022 Innovation Award for his outstanding contributions to the foundation, principles, and applications of social media mining and feature selection for data mining. He co-authored the textbook, <cite>Social Media Mining: An Introduction</cite>, by Cambridge University Press. His research interests include AI, Socially Responsible AI, Social Computing, Social Media Mining. His research work is widely cited. He is Editor-in-Chief of ACM TIST, and Field Chief Editor of Frontiers in Big Data. He is a Fellow of AAAI, AAAS, ACM, and IEEE.</p>
+          </div>
         </div>
       </article>
       <article class="card keynote">
@@ -287,15 +292,19 @@
           <div><p class="eyebrow">Keynote Talk II</p><h3>13:30 – 14:00</h3></div>
         </header>
         <div class="kb">
+          <h4 class="ktitle">Fine-Tuning YOLO26 to Detect Outer and Inner Cochlear Hair Cells Using NAIRR Resources</h4>
           <div class="who">
-            <span class="avatar" aria-hidden="true">SF</span>
+            <span class="avatar"><span aria-hidden="true">SF</span></span>
             <div><div class="name">Prof. Steven Fernandes</div><div class="aff">Creighton University</div></div>
           </div>
-          <dl>
-            <dt>Title</dt><dd class="tba">To be announced</dd>
-            <dt>Abstract</dt><dd class="tba">To be announced</dd>
-            <dt>Bio</dt><dd class="tba">To be announced</dd>
-          </dl>
+          <div class="kpart">
+            <h5>Abstract</h5>
+            <p>Hearing loss affects more than 1.5 billion people worldwide. Of these, 430 million have disabling hearing loss. According to the World Health Organization, unaddressed hearing loss carries an annual global cost of US$980 billion. A major cause of hearing loss is damage to hair cells in the cochlea. When these cells are lost, sound is converted less effectively into neural activity. Researchers count outer and inner hair cells in microscopy images to measure this damage. Manual counting is slow and labor-intensive. In this work, we fine-tune YOLO26x to automate the detection of outer and inner hair cells. YOLO26x is a state-of-the-art model from the latest released generation of the Ultralytics YOLO family. The fine-tuning is carried out using resources from the National Artificial Intelligence Research Resource (NAIRR).</p>
+          </div>
+          <div class="kpart">
+            <h5>Speaker Bio</h5>
+            <p>Steven Fernandes is an Associate Professor of Computer Science at Creighton University. He teaches computer science, data science, and health informatics courses. His current research is on robust, trustworthy, and safe AI for healthcare. Before Creighton, he was a postdoctoral researcher at the University of Alabama at Birmingham on a medical imaging project funded by the National Institutes of Health, and then at the University of Central Florida on projects in robust and trustworthy AI funded by the National Science Foundation and the Defense Advanced Research Projects Agency.</p>
+          </div>
         </div>
       </article>
     </div>
