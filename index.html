@@ -80,7 +80,7 @@
 
   .card { background: var(--surface); border: 1px solid var(--tint-line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
   .card + .card, .card + .interlude, .interlude + .card, .interlude + .interlude { margin-top: 18px; }
-  .keynotes > .card + .card, .notes > .card + .card { margin-top: 0; }
+  .keynotes > .card + .card { margin-top: 0; }
   .card-h { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; background: var(--tint); border-bottom: 1px solid var(--tint-line); padding: 16px 22px; }
   .card-h h3 { font-size: 19px; color: var(--tint-ink); }
   .eyebrow { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
@@ -146,15 +146,6 @@
   .interlude strong { font-family: var(--head); color: var(--ink); }
   .interlude.key { border-style: solid; border-color: #f5c6cf; background: #fff8f9; }
 
-  /* ---------- Notes ---------- */
-  .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .notes .card { padding: 20px 22px; border-color: var(--line); }
-  .notes h3 { font-size: 17px; margin-bottom: 10px; }
-  .notes ul { margin: 0; padding-left: 20px; color: var(--ink-2); font-size: 15px; }
-  .notes li + li { margin-top: 6px; }
-  .legend { list-style: none; padding: 0 !important; }
-  .legend li { display: flex; gap: 10px; align-items: center; }
-  .legend .sym { width: 26px; text-align: center; font-weight: 700; color: var(--accent); }
 
   /* ---------- Footer ---------- */
   footer.site-footer { margin-top: 72px; background: #10131a; color: #c9ced8; font-size: 14px; }
@@ -170,7 +161,7 @@
     .facts ul { grid-template-columns: 1fr 1fr; }
     .facts li:nth-child(3) { border-left: 0; }
     .facts li:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .keynotes, .notes { grid-template-columns: 1fr; }
+    .keynotes { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
     .wrap { padding: 0 16px; }
@@ -565,29 +556,6 @@
     </div>
   </section>
 
-  <section class="block" id="notes" aria-labelledby="notes-h">
-    <h2 id="notes-h">Notes</h2>
-    <div class="body notes">
-      <div class="card">
-        <h3>Presentation Format</h3>
-        <ul>
-          <li>Keynote talks: 25 minutes + 5 minutes Q&amp;A.</li>
-          <li>In-person presentations: 10 minutes + 2 minutes Q&amp;A.</li>
-          <li>Remote presentations: 8 minutes.</li>
-          <li>Poster session: 12:00 – 13:30.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Legend</h3>
-        <ul class="legend">
-          <li><span class="sym">†</span> Contact person</li>
-          <li><span class="sym">&#x1F3C6;</span> Best Paper</li>
-          <li><span class="sym">&#x1F948;</span> Runner-Up</li>
-          <li><span class="sym">&#x2605;</span> Honorable Mention</li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
 </main>
 
